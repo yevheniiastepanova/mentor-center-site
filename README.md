@@ -7,8 +7,7 @@ This project focuses on **layout precision, visual hierarchy, and UI composition
 
 ## 🔗 Live Demo
 
-👉 **https://mentor-center-react.vercel.app/**  
-*(replace with your actual live link if different)*
+👉 https://mentor-center-site.vercel.app/
 
 ---
 
@@ -29,8 +28,8 @@ This project focuses on **layout precision, visual hierarchy, and UI composition
 
 - Fully responsive layout (desktop / tablet / mobile)
 - Pixel-accurate implementation based on a visual design reference
-- Layered UI elements (images + dot patterns + decorative lines)
-- Clean component-based structure
+- Layered UI elements (images, decorative lines, patterns)
+- Clean component-based architecture
 - Modern typography and spacing system
 - Subtle shadows and depth for visual hierarchy
 
@@ -44,22 +43,23 @@ This project focuses on **layout precision, visual hierarchy, and UI composition
   - CSS Grid
   - Absolute positioning & layering
 - **Google Fonts (Poppins)**
-- **Vercel** for deployment
+- **Vercel** (deployment)
 
 ---
 
 ## 📂 Project Structure
 
+```text
 mentor-site-flexbox/
-├─ screenshots/              # Project screenshots for README (desktop / tablet / mobile)
-│  ├─ mentor-site1.png
-│  ├─ mentor-site2.png
-│  └─ mentor-site3.png
+├─ screenshots/
+│  ├─ mentor-site1.png        # Desktop layout
+│  ├─ mentor-site2.png        # Tablet layout
+│  └─ mentor-site3.png        # Mobile layout
 │
 ├─ src/
-│  ├─ assets/                # Images, icons, decorative assets
+│  ├─ assets/                 # Images, icons, decorative assets
 │  │
-│  ├─ components/            # Reusable UI sections
+│  ├─ components/             # Reusable UI sections
 │  │  ├─ Header.jsx
 │  │  ├─ Header.css
 │  │  ├─ Hero.jsx
@@ -73,10 +73,10 @@ mentor-site-flexbox/
 │  │  ├─ Footer.jsx
 │  │  └─ Footer.css
 │  │
-│  ├─ App.jsx                # Main app component
+│  ├─ App.jsx                 # Main app component
 │  ├─ App.css
-│  ├─ index.css              # Global styles
-│  └─ main.jsx               # App entry point
+│  ├─ index.css               # Global styles
+│  └─ main.jsx                # App entry point
 │
 ├─ index.html
 ├─ package.json
@@ -85,6 +85,7 @@ mentor-site-flexbox/
 ├─ eslint.config.js
 ├─ .gitignore
 └─ README.md
+
 
 
 ---
