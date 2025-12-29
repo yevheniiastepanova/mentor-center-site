@@ -1,0 +1,115 @@
+/* ============================================
+                EM SECTION
+============================================ */
+
+.em-section {
+  width: 100%;
+  padding-top: 50px;
+  padding-bottom: 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #ffffff;
+  text-align: center;
+}
+
+/* ===================== TITLE ===================== */
+
+.em-title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1;
+  margin-bottom: 8px;
+}
+
+/* ===================== SUBTEXT ===================== */
+
+.em-subtext {
+  width: 892px;
+  margin-top: 34px;
+  margin-bottom: 36px;
+
+  font-family: "Roboto Slab", serif;
+  font-weight: 300;
+  font-size: 24px;
+  line-height: 1.2;
+  color: #000;
+}
+
+/* ===================== BUTTON ===================== */
+
+.em-btn {
+  background: #35388E;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 10px;
+  border: none;
+  padding: 10px 32px;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.em-btn:hover {
+  opacity: 0.85;
+}
+
+/* =====================================================
+   TABLET ≤ 1024px
+===================================================== */
+
+@media (max-width: 1024px) {
+  .em-section {
+    padding-bottom: 96px;
+  }
+
+  .em-subtext {
+    width: 720px;
+    font-size: 22px;
+  }
+}
+
+/* =====================================================
+   MOBILE ≤ 768px
+===================================================== */
+
+@media (max-width: 768px) {
+  .em-section {
+    padding-top: 40px;
+    padding-bottom: 72px;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .em-title {
+    font-size: 22px;
+  }
+
+  .em-subtext {
+    width: 100%;
+    font-size: 20px;
+    margin-top: 24px;
+    margin-bottom: 32px;
+  }
+}
+
+/* =====================================================
+   SMALL MOBILE ≤ 480px
+===================================================== */
+
+@media (max-width: 480px) {
+  .em-title {
+    font-size: 20px;
+  }
+
+  .em-subtext {
+    font-size: 18px;
+    line-height: 1.3;
+  }
+
+  .em-btn {
+    padding: 10px 28px;
+    font-size: 11px;
+  }
+}

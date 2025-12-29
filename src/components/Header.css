@@ -1,0 +1,126 @@
+.header {
+  width: 100%;
+  background: #ffffff;
+  border-bottom: 1px solid #eaeaea;
+}
+
+/* Внутренний контейнер строго как в Figma: 1376px, высота 100px */
+.header-inner {
+  width: 100%;
+  max-width: 1376px;
+  height: 100px;
+  margin: 0 auto;
+  padding: 0 16px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0b0f1a;
+  letter-spacing: 0.2px;
+}
+
+.logo span {
+  color: #0b0f1a;
+}
+
+/* Nav */
+.nav ul {
+  list-style: none;
+  display: flex;
+  gap: 55px; 
+}
+
+.nav li {
+  font-size: 14px;
+  font-weight: 500;
+  color: #0b0f1a;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.nav li:hover {
+  color: #2a46f4;
+}
+
+/* Support link */
+.support {
+  font-size: 14px;
+  font-weight: 500;
+  color: #0b0f1a;
+  cursor: pointer;
+}
+
+/* Burger (по умолчанию скрыт) */
+.burger {
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.burger span {
+  width: 20px;
+  height: 2px;
+  background: #0b0f1a;
+  border-radius: 10px;
+}
+
+/* =========================
+   TABLET ≤ 1024px
+========================= */
+@media (max-width: 1024px) {
+  .nav ul {
+    gap: 32px;
+  }
+
+  .header-inner {
+    height: 88px;
+  }
+}
+
+/* =========================
+   MOBILE ≤ 768px
+========================= */
+@media (max-width: 768px) {
+  .nav {
+    display: none;
+  }
+
+  .support {
+    display: none;
+  }
+
+  .burger {
+    display: flex;
+  }
+
+  .header-inner {
+    height: 72px;
+    padding: 0 20px;
+  }
+}
+
+/* =========================
+   SMALL MOBILE ≤ 480px
+========================= */
+@media (max-width: 480px) {
+  .header-inner {
+    height: 64px;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+
+  .burger span {
+    width: 18px;
+  }
+}

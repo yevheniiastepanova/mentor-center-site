@@ -1,0 +1,266 @@
+/* ============================================
+                STATS SECTION
+============================================ */
+
+.stats {
+  max-width: 1250px;
+  margin: 120px auto 160px auto;
+  position: relative;
+  font-family: Poppins, sans-serif;
+}
+.stats-dot {
+  width: 5px;
+  height: 5px;
+  background: #35388E;
+  border-radius: 50%;
+}
+
+/* ----------------- ВЕРХ ----------------- */
+
+.stats-top {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 160px;
+  transform: translateX(160px);
+}
+
+.stats-top-img {
+  width: 300px;
+  border-radius: 10px;
+  filter: drop-shadow(0 14px 25px rgba(0,0,0,0.18));
+  transform: translate(-40px, 180px);
+  position: relative;   /* ← добавляем */
+  z-index: 2;  
+}
+
+/* Паттерн сверху */
+.top-dots {
+  position: absolute;
+  right: 320px;      
+  bottom: -160px; 
+  width: 240px;
+  height: 220px;
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 8px;
+  opacity: 0.25;
+}
+
+.dot {
+  width: 5px;
+  height: 5px;
+  background: #35388E;
+  border-radius: 50%;
+}
+
+/* Линия сверху справа */
+.top-line {
+  position: absolute;
+  right: 170px;
+  top: 90%;
+  width: 140px;
+  height: 2px;
+  background: #35388E;
+  opacity: 0.6;
+}
+
+/* Вертикальный текст */
+.side-text {
+  position: absolute;
+  left: -50px;
+  top: 90%;
+  transform: rotate(-90deg);
+  font-size: 14px;
+  font-weight: 600;
+  color: #0B0F1A;
+}
+
+/* ----------------- НИЖНИЙ БЛОК ----------------- */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 180px;
+  position: relative;
+}
+
+/* Каждый элемент */
+.stats-item {
+  position: relative;
+  text-align: center;
+  transform: translateX(120px);
+}
+
+/* Числа */
+.num {
+  font-size: 38px;
+  color: #2E3890;
+  font-weight: 500;
+  margin-bottom: 4px;
+  transform: translate(-8px, -20px);
+}
+
+/* Подписи */
+.label {
+  font-size: 13px;
+  opacity: 0.8;
+  margin-bottom: 18px;
+  transform: translate(-10px, -20px);
+}
+
+/* Фото */
+.stats-photo {
+  width: 300px;
+  border-radius: 10px;
+  filter: drop-shadow(0 14px 25px rgba(0,0,0,0.18));
+  position: relative; /* важное */
+  z-index: 2; /* фото сверху */
+}
+
+/* ----------------- НИЖНИЕ ПАТТЕРНЫ ----------------- */
+.pattern {
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  opacity: 0.16;
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 8px;
+
+  bottom: 12px; 
+  right: -25px; 
+  z-index: 1; 
+}
+
+/* Левый */
+.stats-item .pattern:not(.right) {
+  right: -30px;
+  bottom: 12px;
+}
+
+/* Правый */
+.pattern.right {
+  right: -28px;
+  bottom: 12px;
+}
+
+/* ============================================
+                END STATS SECTION
+============================================ */
+/* ===================================================== */
+@media (max-width: 1024px) {
+  .stats {
+    margin: 80px auto 120px;
+    padding: 0 24px;
+  }
+
+  /* декор скрыт навсегда */
+  .top-dots,
+  .top-line,
+  .side-text,
+  .pattern {
+    display: none;
+  }
+
+  /* КОМПОЗИЦИЯ СОХРАНЕНА */
+  .stats-grid {
+    grid-template-columns: 1fr auto 1fr;
+    gap: 80px;
+    justify-items: center; 
+  }
+
+  /* 🔑 ВАЖНО: убираем desktop-сдвиг */
+  .stats-item {
+    transform: none;
+  }
+
+  .stats-top {
+    transform: none;
+  }
+
+  .stats-top-img {
+    width: 240px;
+    transform: none;
+  }
+
+  .stats-photo {
+    width: 220px;
+  }
+
+  .num {
+    font-size: 32px;
+    transform: none;
+  }
+
+  .label {
+    font-size: 13px;
+    transform: none;
+  }
+}
+
+
+/* =====================================================
+   MOBILE FIX — сохраняем композицию, ничего не прыгает
+===================================================== */
+
+@media (max-width: 768px) {
+
+  /* 1️⃣ Контейнер — центрируем */
+  .stats {
+    margin: 64px auto 96px;
+    padding: 0 16px;
+  }
+
+  /* 2️⃣ GRID — остаётся 3 колонки */
+  .stats-grid {
+    grid-template-columns: 1fr auto 1fr;
+    gap: 32px;               
+    justify-items: center;  
+  }
+
+  /* 3️⃣ УБИРАЕМ ВСЕ СДВИГИ */
+  .stats-item {
+    transform: none;
+  }
+
+  .num,
+  .label {
+    transform: none;
+  }
+
+  /* 4️⃣ Уменьшаем фото, но НЕ меняем логику */
+  .stats-photo {
+    width: 140px;
+    max-width: 100%;
+  }
+
+  /* 5️⃣ Масштаб текста */
+  .num {
+    font-size: 22px;
+  }
+
+  .label {
+    font-size: 11px;
+  }
+
+  /* 6️⃣ Верхняя картинка — тоже без сдвига */
+  .stats-top {
+    transform: none;
+    margin-bottom: 80px;
+  }
+
+  .stats-top-img {
+    width: 180px;
+    transform: none;
+  }
+
+  /* 7️⃣ Декор — выключен */
+  .top-dots,
+  .top-line,
+  .side-text,
+  .pattern {
+    display: none;
+  }
+}

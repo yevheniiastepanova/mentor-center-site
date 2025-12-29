@@ -1,0 +1,148 @@
+/* ================= FOOTER ROOT ================= */
+
+.footer {
+  width: 100%;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+}
+
+/* ================= IMAGE WRAPPER (ANCHOR) ================= */
+
+.footer-image-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 1440px;
+  overflow: hidden;
+}
+
+.footer-image {
+  width: 100%;
+  display: block;
+  opacity: 0.6;
+}
+
+.footer-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.25);
+  pointer-events: none;
+}
+
+/* ================= LEFT TEXT ================= */
+
+.footer-left {
+  position: absolute;
+  left: 5%;
+  bottom: 8%;
+  color: #0b0f1a;
+  line-height: 1.6;
+  z-index: 2;
+}
+
+.footer-left p {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.company-title {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.company-note {
+  font-size: 13px;
+  opacity: 0.7;
+  margin-top: 10px;
+}
+
+/* ================= CENTER LOGO ================= */
+
+.footer-right {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 2;
+}
+
+.footer-logo {
+  font-family: Poppins, sans-serif;
+  font-weight: 700;
+  font-size: 128px;
+  line-height: 1;
+  color: transparent;
+  -webkit-text-stroke: 1.3px rgba(11, 15, 26, 0.8);
+}
+
+.footer-subtitle {
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 6px;
+  opacity: 0.85;
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 1024px) {
+  .footer-left {
+    left: 4%;
+    bottom: 6%;
+  }
+
+  .footer-logo {
+    font-size: 96px;
+  }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 768px) {
+  .footer-image-wrapper {
+    padding-bottom: 40px;
+  }
+
+  .footer-left,
+  .footer-right {
+    position: static;
+    transform: none;
+    text-align: center;
+  }
+
+  .footer-image-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-left {
+    margin-top: 24px;
+  }
+
+  .footer-logo {
+    font-size: 72px;
+  }
+
+  .footer-subtitle {
+    font-size: 13px;
+  }
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 480px) {
+  .footer-logo {
+    font-size: 56px;
+  }
+
+  .footer-left p {
+    font-size: 13px;
+  }
+
+  .company-note {
+    font-size: 12px;
+  }
+}

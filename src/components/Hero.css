@@ -1,0 +1,513 @@
+/* =====================================
+   HERO ROOT
+   (1376px центрируется как в Figma)
+===================================== */
+.hero {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+  font-family: "Poppins", system-ui, sans-serif;
+}
+
+.hero-inner {
+  position: relative;
+  width: 1376px;
+  height: 720px;
+}
+
+/* =====================================
+   IMAGE FRAME
+===================================== */
+.hero-image-wrap {
+  position: relative;
+  left: 80px;
+  width: 1217px;
+  height: 587px;
+  border-radius: 10px;
+  overflow: hidden;   
+}
+
+/* фон */
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* затемнение */
+.hero-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.75) 0%,
+    rgba(0, 0, 0, 0.4) 40%,
+    rgba(0, 0, 0, 0) 100%
+  );
+  z-index: 1;
+}
+
+/* =====================================
+   OVERLAY (контент поверх фото)
+===================================== */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+
+  /* ВОТ ПРАВИЛЬНЫЕ ОТСТУПЫ */
+  padding: 330px 1px 90px 150px;
+
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  z-index: 3;
+}
+
+/* =====================================
+   LEFT SIDE (title)
+===================================== */
+.hero-main {
+  max-width: 400px;
+}
+
+.hero-title {
+  font-size: 40px;
+  font-weight: 600;
+  color: white;
+  line-height: 100%;
+  margin-bottom: 18px;
+}
+
+.hero-subtitle {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 150%;
+  margin-bottom: 24px;
+}
+
+.hero-btn {
+  width: 120px;
+  height: 32px;
+  border-radius: 4px;
+  background: #4633ff;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 600;
+  border: none;
+}
+
+/* Новая независимая обёртка для левого текста */
+.hero-main-wrapper {
+  position: absolute;
+  top: 100px;   
+  left: 150px;
+  z-index: 5;
+}
+
+
+/* =====================================
+   RIGHT SIDE + CARD
+===================================== */
+.hero-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  /* карточка вправо */
+ margin-left: 480px; 
+}
+
+/* Белая карточка */
+.hero-card {
+  width: 454px;
+  padding: 28px 32px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.15);
+  z-index: 4;
+  transform: translateX(90px); /* сдвиг вправо */
+}
+
+.hero-card-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.hero-card-text {
+  font-size: 12px;
+  color: #5c5f6a;
+  line-height: 150%;
+  margin-bottom: 20px;
+}
+
+/* =====================================
+ /* ====== SEARCH PILL (updated) ====== */
+.hero-search-pill {
+  height: 54px;
+  border-radius: 999px;
+  /* 🎨 ЯВНЫЙ ГРАДИЕНТ С РАЗМЫВАНИЕМ К ПРАВОЙ ЧАСТИ */
+  background: linear-gradient(
+    90deg,
+    rgba(240, 241, 245, 1) 0%,   /* плотный серый слева */
+    rgba(240, 241, 245, 1) 55%,  /* держим серый до середины */
+    rgba(240, 241, 245, 0) 100%  /* к правому краю плавно в прозрачность */
+  );
+
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+  z-index: 5;
+}
+
+/* Left select */
+.hero-search-select {
+  padding: 0 22px;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Новый разделитель из макета (8px x 51px) */
+.hero-search-divider {
+  width: 8px;
+  height: 54px;
+  background: #FFFCFC;
+}
+
+
+/* input */
+.hero-search-input {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding: 0 18px;
+  gap: 10px;
+}
+
+.hero-search-input input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-size: 10px;
+  color: #5c5f6a;
+}
+
+.hero-search-input input::placeholder {
+  color: #B9BBC6;
+}
+
+/* SEARCH BUTTON WITH ICON */
+.hero-search-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: white;
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-search-circle img {
+  width: 29px;
+  height: 29px;
+}
+
+
+/* =====================================
+   SOCIAL ICONS
+===================================== */
+.hero-social {
+  position: absolute;
+  top: 450px;    
+  right: 12px;  
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+
+.social-icon {
+  width: 14px;
+  height: 14px;
+}
+/* =====================================
+   VERTICAL TEXT (We are here)
+===================================== */
+
+/* ================ ДВЕ ЧЁРТОЧКИ ================ */
+.hero-lines {
+  position: absolute;
+  left: 40px;
+  top: 235px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  z-index: 10;
+}
+
+.hero-line {
+  width: 26px;
+  height: 2px;
+  background: white;
+  border-radius: 2px;
+}
+
+/* ================ ВЕРТИКАЛЬНЫЙ ТЕКСТ ================ */
+.hero-vertical-text-wrap {
+  position: absolute;
+  left: 40px;
+  top: 500px;
+  transform: rotate(-90deg);
+  transform-origin: left top;
+  z-index: 10;
+}
+
+.hero-vertical-text-wrap span {
+  color: white;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+}
+
+
+
+/* =====================================
+   WHITE FRAME LINES (decor)
+===================================== */
+.hero-frame {
+  position: absolute;
+  background: #fff;
+  z-index: 3;
+}
+
+.hero-frame-top {
+  top: 300px;
+  right: 20px;
+  width: 250px;
+  height: 2px;
+}
+
+.hero-frame-right {
+  top: 300px;
+  right: 20px;
+  width: 2px;
+  height: 140px;
+}
+
+.hero-frame-bottom {
+  bottom: 20px;
+  right: 20px;
+  width: 2px;
+  height: 70px;
+}
+
+/* нижняя горизонтальная — отключена */
+.hero-frame-bottom-right {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .hero-inner {
+    width: 100%;
+    height: auto;
+  }
+
+  .hero-image-wrap {
+    left: 0;
+    width: 100%;
+    height: 560px;
+    border-radius: 0;
+  }
+
+  /* ЛЕВЫЙ ТЕКСТ */
+  .hero-main-wrapper {
+    top: 90px;
+    left: 64px;
+  }
+
+  .hero-title {
+    font-size: 34px;
+  }
+
+  /*  overlay больше НЕ управляет карточкой */
+  .hero-overlay {
+    padding: 0;
+  }
+
+  /*  ПРАВАЯ КАРТОЧКА — АБСОЛЮТНО */
+  .hero-right {
+    position: absolute;
+    top: 260px;          
+    right: 34px;       
+    margin: 0;
+    width: auto;
+    justify-content: flex-end;
+    align-items: flex-start;
+  }
+
+  .hero-card {
+    width: 380px;
+    transform: none;
+    max-height: none;    
+  }
+
+  /* ❌ иконки */
+  .hero-social {
+    display: none;
+  }
+
+  /* ❌ декор */
+  .hero-lines,
+  .hero-vertical-text-wrap,
+  .hero-frame {
+    display: none;
+  }
+    /* 🔧 SEARCH PILL — ТОЛЬКО ТИПОГРАФИЯ */
+  .hero-search-select {
+    padding: 0 16px;         
+    font-size: 9px;         
+    line-height: 1.2;
+    white-space: nowrap;     
+  }
+
+  .hero-search-select span {
+    display: block;
+    max-width: 140px;         
+    overflow: hidden;
+    text-overflow: ellipsis; 
+  }
+
+  .hero-search-input {
+    padding: 0 12px;         
+    gap: 6px;
+  }
+
+  .hero-search-input input {
+    font-size: 9px;
+    line-height: 1.2;
+  }
+
+  .hero-search-input input::placeholder {
+    font-size: 9px;
+  }
+
+  .hero-search-circle {
+    width: 28px;              
+    height: 28px;
+  }
+
+  .hero-search-circle img {
+    width: 22px;
+    height: 22px;
+  }
+
+  .hero-search-divider {
+    background: transparent;
+    border-left: 1px solid #e6e8f0;
+    width: 1px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  /* HERO контейнер */
+  .hero {
+    padding-top: 0;
+  }
+
+  .hero-inner {
+    width: 100%;
+    height: auto;
+  }
+
+  /* КАРТИНКА */
+  .hero-image-wrap {
+    left: 0;
+    width: 100%;
+    height: 100vh; 
+    border-radius: 0;
+  }
+
+  /* ГРАДИЕНТ */
+  .hero-gradient {
+    background: linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.65) 0%,
+      rgba(0, 0, 0, 0.35) 50%,
+      rgba(0, 0, 0, 0.1) 100%
+    );
+  }
+
+  /* ===== ТЕКСТ + КНОПКА (ПО ЦЕНТРУ КАРТИНКИ) ===== */
+  .hero-main-wrapper {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 5;
+
+    width: 100%;
+    max-width: 320px;
+    padding: 0 20px;
+    text-align: center;
+  }
+
+  .hero-title {
+    font-size: 26px;
+    line-height: 1.1;
+    margin-bottom: 14px;
+  }
+
+  .hero-subtitle {
+    font-size: 13px;
+    margin-bottom: 20px;
+  }
+
+  .hero-btn {
+    width: 160px;
+    height: 38px;
+    font-size: 11px;
+  }
+
+  /* ❌ ПОЛНОСТЬЮ УБИРАЕМ КАРТОЧКУ */
+  .hero-card {
+    display: none;
+  }
+
+  /* ❌ УБИРАЕМ ИКОНКИ */
+  .hero-social {
+    display: none;
+  }
+
+  /* ❌ УБИРАЕМ ПРАВУЮ ЧАСТЬ */
+  .hero-right {
+    display: none;
+  }
+
+  /* ❌ ДЕКОР */
+  .hero-lines,
+  .hero-vertical-text-wrap,
+  .hero-frame {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 24px;
+  }
+
+  .hero-card-title {
+    font-size: 14px;
+  }
+
+  .hero-card-text {
+    font-size: 12px;
+  }
+}
